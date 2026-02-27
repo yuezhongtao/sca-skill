@@ -1,0 +1,35 @@
+[flake8]
+# 最大行长度
+max-line-length = 88
+
+# 忽略的错误和警告
+ignore = 
+    E203,  # 冒号前空格
+    W503,  # 换行符前操作符
+    W504,  # 换行符后操作符
+    C901,  # 函数复杂度太高
+
+# 排除的文件和目录
+exclude = 
+    .git,
+    __pycache__,
+    build,
+    dist,
+    venv,
+    .venv,
+    env,
+    .env,
+    .tox,
+    .eggs,
+    *.egg,
+    docs,
+    tests/fixtures,
+
+# 每行最大复杂度
+max-complexity = 10
+
+# 统计信息
+statistics = True
+
+# 显示错误位置
+show-source = True

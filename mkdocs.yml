@@ -1,0 +1,68 @@
+site_name: SCA Skill
+site_description: 通用代码成分分析技能
+site_url: https://sca-skill.readthedocs.io/
+
+repo_name: sca-skill/sca-skill
+repo_url: https://github.com/sca-skill/sca-skill
+edit_uri: edit/main/docs/
+
+nav:
+  - 首页: index.md
+  - 快速开始:
+    - 安装: getting-started/installation.md
+    - 基本使用: getting-started/basic-usage.md
+    - 示例: getting-started/examples.md
+  - 用户指南:
+    - 命令行接口: guide/cli.md
+    - API接口: guide/api.md
+    - 插件系统: guide/plugins.md
+  - 开发指南:
+    - 贡献指南: development/contributing.md
+    - 插件开发: development/plugin-development.md
+    - API参考: development/api-reference.md
+  - 关于:
+    - 许可证: about/license.md
+    - 更新日志: about/changelog.md
+
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - search.highlight
+    - content.code.copy
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: dark
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+
+markdown_extensions:
+  - admonition
+  - codehilite
+  - pymdownx.superfences
+  - pymdownx.tabbed
+  - pymdownx.details
+  - toc:
+      permalink: true
+
+plugins:
+  - search
+  - mkdocstrings:
+      handlers:
+        python:
+          options:
+            docstring_style: google
+            show_root_heading: true
+            show_source: true
+
+copyright: Copyright &copy; 2024 SCA Skill Team
